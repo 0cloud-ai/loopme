@@ -2,6 +2,7 @@ explore:
   - name: test1
     files: 
       - test1.md
+      - "./drafts/20250927103948.md"
   - name: "ki"
     files: []
       - "draft/20250921074012.md"

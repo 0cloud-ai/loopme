@@ -1,0 +1,9 @@
+workspace:
+  - name: test1
+    files: 
+      - test1.md
+      - "draft1/202509201129531.md"
+  - name: "ki"
+    files: []
+      - "draft/20250921074012.md"
+      - "draft/111.md"

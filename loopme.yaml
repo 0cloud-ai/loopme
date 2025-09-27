@@ -9,4 +9,5 @@ explore:
       - "draft/111.md"
 
 settings:
+  draftPath: "draft"
   inboxPath: "draft"

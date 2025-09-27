@@ -1,0 +1,11 @@
+explore:
+  - name: test1
+    files: 
+      - test1.md
+  - name: "ki"
+    files: []
+      - "draft/20250921074012.md"
+      - "draft/111.md"
+
+settings:
+  inboxPath: "draft"
